@@ -159,29 +159,34 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 <div><b>Mosley St</b>Unit 4, Wasaga Beach</div>
 </div>
 </div>
-<div class="signbox" aria-label="Neon barber sign illustration" role="img">
+<div class="signbox" aria-label="Neon sign reading Wasaga Beach Barber Shop, Ontario" role="img">
 <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
 <defs>
-<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="gl2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<pattern id="brick" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#0c0c0e"/><path d="M0 0H60M0 15H60M30 0V15M0 15V30M60 15V30" stroke="#17171b" stroke-width="2"/></pattern>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glr" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="a"/><feFlood flood-color="#ff3b5c" flood-opacity=".9"/><feComposite in2="a" operator="in" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="gl2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<pattern id="brick" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#0c0c0e"/><path d="M0 0H60M0 15H60M30 0V15M0 15V30M60 15V30" stroke="#161619" stroke-width="2"/></pattern>
+<path id="arcTop" d="M 96 250 A 104 104 0 0 1 304 250"/>
+<path id="arcBot" d="M 82 250 A 118 118 0 0 0 318 250"/>
 </defs>
 <rect width="400" height="500" fill="url(#brick)"/>
-<ellipse cx="200" cy="210" rx="170" ry="130" fill="#ff3b5c" opacity=".12" filter="url(#gl2)"/>
-<g class="flick">
-<text x="200" y="190" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="104" letter-spacing="6" fill="none" stroke="#ffd0d8" stroke-width="2.2" filter="url(#gl)">BARBER</text>
-<text x="200" y="190" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="104" letter-spacing="6" fill="none" stroke="#ff3b5c" stroke-width="5" opacity=".55" filter="url(#gl)">BARBER</text>
+<circle cx="200" cy="250" r="150" fill="#ff3b5c" opacity=".14" filter="url(#gl2)"/>
+<circle cx="200" cy="250" r="135" fill="none" stroke="#fff1ea" stroke-width="3" filter="url(#glr)"/>
+<circle class="flick" cx="200" cy="250" r="123" fill="none" stroke="#ff3b5c" stroke-width="2" filter="url(#gl)"/>
+<g font-family="Inter, Arial, sans-serif" font-weight="600" fill="#fff1ea" filter="url(#glr)">
+<text font-size="15" letter-spacing="7"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">WASAGA BEACH</textPath></text>
+<text font-size="13" letter-spacing="7"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">ONTARIO</textPath></text>
 </g>
-<text x="200" y="240" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="34" fill="none" stroke="#3fd9ff" stroke-width="1.6" filter="url(#gl)">Cuts &amp; Shaves</text>
-<g filter="url(#gl)" fill="none" stroke-linecap="round">
-<rect x="70" y="80" width="260" height="190" rx="14" stroke="#3fd9ff" stroke-width="2" opacity=".7"/>
-<rect x="180" y="315" width="40" height="120" rx="20" stroke="#f2efe9" stroke-width="2.5"/>
-<path d="M182 352 L218 330 M182 380 L218 358 M182 408 L218 386 M184 432 L216 414" stroke="#ff3b5c" stroke-width="4"/>
-<path d="M170 312 H230 M170 438 H230" stroke="#f2efe9" stroke-width="3"/>
-<circle cx="200" cy="302" r="7" stroke="#f2efe9" stroke-width="2.5"/>
+<circle cx="90" cy="250" r="3" fill="#ff3b5c" filter="url(#gl)"/>
+<circle cx="310" cy="250" r="3" fill="#ff3b5c" filter="url(#gl)"/>
+<g transform="translate(171 160) scale(1.6)" fill="none" stroke-linecap="round">
+<path d="M14.5 23.5 L27 3 M21.5 23.5 L9 3" stroke="#ff3b5c" stroke-width="2.2" filter="url(#gl)"/>
+<g stroke="#fff1ea" stroke-width="1.8" filter="url(#glr)"><circle cx="11.5" cy="28.5" r="5"/><circle cx="24.5" cy="28.5" r="5"/></g>
 </g>
+<text x="200" y="276" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="66" letter-spacing="5" fill="#fff5ef" filter="url(#glr)">BARBER</text>
+<g filter="url(#gl)"><path d="M138 299 H170 M230 299 H262" stroke="#ff3b5c" stroke-width="2" stroke-linecap="round"/>
+<text x="200" y="306" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="24" letter-spacing="8" fill="#ff3b5c">SHOP</text></g>
 </svg>
-<span class="tag">Walk in under the sign</span>
 </div>
 </div></section>
 
