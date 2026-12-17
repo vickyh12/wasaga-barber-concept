@@ -91,13 +91,13 @@ section{padding:90px 0;border-top:1px solid var(--line)}
 .gallery figure:nth-child(1),.gallery figure:nth-child(6){grid-column:span 2;grid-row:span 2}
 @media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery figure:nth-child(6){grid-column:auto;grid-row:auto}}
 figure{position:relative;margin:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:#09090b;box-shadow:0 10px 24px rgba(40,30,20,.15)}
-figure svg{display:block;width:100%;height:100%;aspect-ratio:1;transition:transform .4s}
-figure:hover svg{transform:scale(1.04)}
+figure img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;transition:transform .4s}
+figure:hover img{transform:scale(1.04)}
 figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#d6d2ca}
 figure:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
 dialog{background:#fff;border:1px solid var(--line);border-radius:6px;padding:0;width:min(92vw,620px);color:var(--ink)}
 dialog::backdrop{background:rgba(20,18,16,.7)}
-dialog svg{display:block;width:100%;height:auto}
+dialog img{display:block;width:100%;height:auto;max-height:80vh;object-fit:contain;background:#111}
 dialog .bar{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 dialog button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:3px;width:44px;height:44px;font-size:22px;cursor:pointer}
 
@@ -131,11 +131,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 .mcall{display:none}
 @media(max-width:640px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20}.mcall .btn{flex:1}footer{padding-bottom:96px}}
-@media(prefers-reduced-motion:reduce){.flick{animation:none}html{scroll-behavior:auto}.btn,figure svg{transition:none}}
+@media(prefers-reduced-motion:reduce){.flick{animation:none}html{scroll-behavior:auto}.btn,figure img{transition:none}}
 </style>
 </head>
 <body>
-<div class="concept">Unofficial concept design, not affiliated with Wasaga Barber Shop · prices shown are samples</div>
+<div class="concept">Unofficial concept design, not affiliated with Wasaga Barber Shop · prices and photos shown are samples</div>
 <div class="info"><div class="wrap"><span class="addr">1295 Mosley St, Unit 4 · Wasaga Beach, ON</span><span><span id="today"></span> · <a href="tel:+17054291330">705-429-1330</a></span></div></div>
 
 <header class="top"><div class="wrap">
@@ -201,7 +201,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 </div></section>
 
 <section id="gallery"><div class="wrap">
-<div class="head"><div><p class="kicker">Inside the shop</p><h2>Gallery</h2></div><p>Tap any picture to see it larger.</p></div>
+<div class="head"><div><p class="kicker">The craft</p><h2>Gallery</h2></div><p>Tap any picture to see it larger. Sample photos from <a href="https://unsplash.com/s/photos/barber-shop?license=free">Unsplash</a>, to be replaced with photos of the shop.</p></div>
 <div class="gallery" id="gal"></div>
 </div></section>
 
@@ -264,23 +264,21 @@ const t=hours[d][1],open=t&&hr>=t[0]&&hr<t[1];
 document.getElementById('today').textContent=open?`Open today until ${fmt(t[1])}`:(t&&hr<t[0]?`Opens today at ${fmt(t[0])}`:'Closed now');
 document.getElementById('yr').textContent=now.getFullYear();
 
-const g=(c,w=3)=>`fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"`;
-const P='#ff3b5c',B='#3fd9ff',W='#f2efe9';
-const wall=`<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="rg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1b1418"/><stop offset="1" stop-color="#09090b"/></radialGradient></defs><rect width="200" height="200" fill="url(#rg)"/>`;
+const U='https://images.unsplash.com/photo-';
 const art=[
-["Barber pole",`<rect x="80" y="34" width="40" height="132" rx="20" ${g(W)}/><g ${g(P,4)}><path d="M82 64 L118 44"/><path d="M82 92 L118 72"/><path d="M82 120 L118 100"/><path d="M82 148 L118 128"/></g><line x1="70" y1="30" x2="130" y2="30" ${g(W,4)}/><line x1="70" y1="170" x2="130" y2="170" ${g(W,4)}/><circle cx="100" cy="22" r="6" ${g(W)}/>`],
-["Shears",`<g ${g(W,4)}><circle cx="70" cy="140" r="18"/><circle cx="130" cy="140" r="18"/><path d="M82 126 L128 40"/><path d="M118 126 L72 40"/></g><circle cx="100" cy="94" r="4" fill="${P}" filter="url(#glow)"/>`],
-["Clippers",`<rect x="74" y="56" width="52" height="112" rx="22" ${g(W)}/><rect x="68" y="36" width="64" height="20" rx="3" ${g(P)}/><g ${g(P,2)}>${[76,84,92,100,108,116,124].map(x=>`<line x1="${x}" y1="28" x2="${x}" y2="36"/>`).join('')}</g><line x1="100" y1="80" x2="100" y2="104" ${g(B,5)}/>`],
-["Straight razor",`<path d="M40 120 L140 70 q18 -6 20 10 L66 132 Z" ${g(W)}/><path d="M66 132 L40 150 q-12 6 -14 -6 L40 120" ${g(P)}/><circle cx="46" cy="130" r="3" fill="${P}" filter="url(#glow)"/>`],
-["The chair",`<g ${g(W)}><path d="M70 40 h60 v56 h-60 z"/><path d="M60 100 h80 v20 h-80 z"/><path d="M60 100 v-16 M140 100 v-16"/><path d="M100 120 v36"/><path d="M70 166 h60"/><path d="M90 120 l-18 26 h56 l-18 -26"/></g><path d="M78 52 h44" ${g(P,3)}/>`],
-["Hot towel shave",`<path d="M50 120 q50 -40 100 0 q-50 30 -100 0z" ${g(W)}/><g ${g(P,2.5)}><path d="M70 92 q-8 -14 0 -26 q8 -12 0 -24"/><path d="M100 86 q-8 -14 0 -26 q8 -12 0 -24"/><path d="M130 92 q-8 -14 0 -26 q8 -12 0 -24"/></g><path d="M60 150 h80" ${g(W,3)}/>`],
-["Comb & brush",`<rect x="34" y="60" width="132" height="22" rx="4" ${g(W)}/><g ${g(W,2)}>${Array.from({length:14},(_,i)=>`<line x1="${42+i*9}" y1="82" x2="${42+i*9}" y2="${i<7?104:96}"/>`).join('')}</g><rect x="56" y="124" width="70" height="30" rx="14" ${g(P)}/><path d="M126 139 h44" ${g(P,6)}/>`],
-["Fresh fade",`<path d="M70 150 q-12 -70 30 -90 q42 20 30 90" ${g(W)}/><path d="M74 104 q26 -36 52 0" ${g(P)}/><g stroke="${W}" stroke-width="2" filter="url(#glow)">${[112,120,128,136].map((y,i)=>`<line x1="${72+i}" y1="${y}" x2="${78+i}" y2="${y}" stroke-opacity="${1-i*.22}"/><line x1="${122-i}" y1="${y}" x2="${128-i}" y2="${y}" stroke-opacity="${1-i*.22}"/>`).join('')}</g>`]
+["Straight-razor detailing","1599351431202-1e0f0137899a","A barber using a straight razor to detail a man's haircut"],
+["The chair","1585747860715-2ba37e788b70","Black leather barber chair against a brick wall"],
+["Tools of the trade","1621605815971-fbc98d665033","Hair clippers, scissors and a comb on a slate board"],
+["Beard trim","1517832606299-7ae9b720a186","Black and white photo of a barber trimming a beard with scissors"],
+["Scissor work","1657105052497-f996284ffff8","A barber trimming hair with thinning shears and a comb"],
+["The fresh cut","1503951914875-452162b0f3f1","A man sitting in a barber's chair"],
+["Precision cuts","1647140655214-e4a2d914971f","A barber cutting a client's hair with scissors"],
+["Clipper work","1493256338651-d82f7acb2b38","A barber using hair clippers"]
 ];
-const svg=a=>`<svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(a[0])} neon illustration">${wall}${a[1]}</svg>`;
-document.getElementById('gal').innerHTML=art.map((a,i)=>`<figure tabindex="0" data-i="${i}">${svg(a)}<figcaption>${esc(a[0])}</figcaption></figure>`).join('');
+const img=(a,w)=>`<img src="${U}${a[1]}?auto=format&fit=crop&w=${w}&q=75" alt="${esc(a[2])}" loading="lazy">`;
+document.getElementById('gal').innerHTML=art.map((a,i)=>`<figure tabindex="0" data-i="${i}">${img(a,i===0||i===5?900:500)}<figcaption>${esc(a[0])}</figcaption></figure>`).join('');
 const dlg=document.getElementById('dlg');
-const show=i=>{document.getElementById('dlgart').innerHTML=svg(art[i]);document.getElementById('dlgcap').textContent=art[i][0];dlg.showModal()};
+const show=i=>{document.getElementById('dlgart').innerHTML=img(art[i],1200);document.getElementById('dlgcap').textContent=art[i][0];dlg.showModal()};
 const gal=document.getElementById('gal');
 gal.addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i)});
 gal.addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i)}});
