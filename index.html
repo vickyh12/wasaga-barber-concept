@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasaga Barber Shop | Haircuts &amp; Shaves on Mosley St, Wasaga Beach</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Wasaga Barber Shop at 1295 Mosley St, Unit 4, Wasaga Beach. Men's haircuts, beard trims, head shaves and hot towel shaves. Open Mon–Sat. Call 705-429-1330 to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Yellowtail&family=Oswald:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a12;--panel:#12121d;--ink:#ecebf5;--mute:#a3a1b8;--pink:#ff2e88;--blue:#21e6ff;--line:#26253a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.concept{background:#1c1b2b;color:var(--mute);font-size:13px;text-align:center;padding:6px 12px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:10;background:rgba(10,10,18,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{font:400 28px Yellowtail,cursive;color:var(--pink);text-decoration:none;text-shadow:0 0 6px var(--pink),0 0 18px rgba(255,46,136,.6);white-space:nowrap}
+.links{display:flex;gap:20px;font:600 15px Oswald,sans-serif;letter-spacing:.04em}
+.links a{color:var(--ink);text-decoration:none}
+.links a:hover{color:var(--blue)}
+@media(max-width:760px){.links,.top .btn{display:none}.top .wrap{justify-content:center}}
+
+/* neon button */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border:2px solid var(--blue);border-radius:6px;color:var(--blue);font:600 17px Oswald,sans-serif;letter-spacing:.06em;text-decoration:none;text-transform:uppercase;box-shadow:0 0 8px rgba(33,230,255,.5),inset 0 0 8px rgba(33,230,255,.35);text-shadow:0 0 6px rgba(33,230,255,.8);transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--blue);color:#06121a;text-shadow:none;outline:none}
+.btn.pink{border-color:var(--pink);color:var(--pink);box-shadow:0 0 8px rgba(255,46,136,.5),inset 0 0 8px rgba(255,46,136,.35);text-shadow:0 0 6px rgba(255,46,136,.8)}
+.btn.pink:hover,.btn.pink:focus-visible{background:var(--pink);color:#1a0610}
+
+/* hero */
+.hero{position:relative;padding:72px 0 80px;text-align:center;background:radial-gradient(ellipse at 50% 30%,rgba(255,46,136,.16),transparent 60%),radial-gradient(ellipse at 50% 90%,rgba(33,230,255,.1),transparent 60%);border-bottom:1px solid var(--line)}
+.sign{display:inline-block;padding:26px 34px 30px;border:3px solid var(--blue);border-radius:18px;box-shadow:0 0 10px var(--blue),0 0 30px rgba(33,230,255,.45),inset 0 0 14px rgba(33,230,255,.4)}
+.sign .open{font:400 clamp(17px,3vw,22px) Monoton,cursive;color:var(--blue);letter-spacing:.2em;text-shadow:0 0 6px var(--blue),0 0 16px var(--blue)}
+.sign h1{margin:6px 0 0;font:400 clamp(54px,11vw,112px)/1 Yellowtail,cursive;color:#ffd6ea;text-shadow:0 0 4px #fff,0 0 10px var(--pink),0 0 24px var(--pink),0 0 48px var(--pink);animation:flick 6s infinite}
+.sign .sub{font:400 clamp(16px,3.4vw,26px) Monoton,cursive;color:var(--pink);letter-spacing:.25em;text-shadow:0 0 8px var(--pink)}
+@keyframes flick{0%,92%,96%,100%{opacity:1}93%,95%{opacity:.55}}
+.hero p{max-width:56ch;margin:28px auto 26px;font-size:18px;color:var(--mute)}
+.hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.status{margin-top:22px;font:600 15px Oswald,sans-serif;letter-spacing:.06em;color:var(--mute)}
+.status b{color:#4dff9e;text-shadow:0 0 8px #4dff9e}
+.status b.closed{color:var(--pink);text-shadow:0 0 8px var(--pink)}
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h2{margin:0 0 8px;font:600 clamp(32px,5vw,46px)/1.05 Oswald,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+h2 span{color:var(--pink);text-shadow:0 0 10px var(--pink)}
+.lead{color:var(--mute);margin:0 0 32px;max-width:60ch}
+
+/* services */
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;transition:border-color .2s,box-shadow .2s}
+.svc:hover{border-color:var(--blue);box-shadow:0 0 16px rgba(33,230,255,.25)}
+.svc .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.svc h3{margin:0;font:600 21px Oswald,sans-serif;letter-spacing:.03em}
+.svc .price{font:600 24px Oswald,sans-serif;color:var(--blue);text-shadow:0 0 8px rgba(33,230,255,.7);white-space:nowrap}
+.svc p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.note{font-size:13px;color:var(--mute);margin:18px 0 0}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:zoom-in}
+figure svg{display:block;width:100%;height:auto;aspect-ratio:1}
+figcaption{padding:10px 14px;font:600 15px Oswald,sans-serif;letter-spacing:.05em;color:var(--mute);border-top:1px solid var(--line)}
+figure:hover{border-color:var(--pink);box-shadow:0 0 16px rgba(255,46,136,.3)}
+figure:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+dialog{background:#05050b;border:2px solid var(--pink);border-radius:14px;padding:0;max-width:min(92vw,640px);color:var(--ink);box-shadow:0 0 30px rgba(255,46,136,.5)}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog svg{display:block;width:100%;height:auto}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font:600 16px Oswald,sans-serif}
+dialog button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;min-width:44px;min-height:44px;font-size:20px;cursor:pointer}
+
+/* visit */
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card h3{margin:0 0 12px;font:600 22px Oswald,sans-serif;letter-spacing:.04em;color:var(--blue)}
+table{width:100%;border-collapse:collapse}
+td{padding:8px 0;border-bottom:1px dashed var(--line)}
+td:last-child{text-align:right}
+tr.today td{color:var(--pink);font-weight:600}
+.big{font:600 26px Oswald,sans-serif;color:var(--ink);text-decoration:none}
+.card p{margin:0 0 14px}
+.map{display:block;margin-top:6px}
+
+footer{padding:36px 0 48px;text-align:center;color:var(--mute);font-size:14px}
+footer .brand{font-size:34px}
+
+/* mobile sticky call */
+.mcall{display:none}
+@media(max-width:760px){.mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20}.mcall .btn{flex:1;background:var(--pink);color:#1a0610;border-color:var(--pink);text-shadow:none}footer{padding-bottom:90px}}
+@media(prefers-reduced-motion:reduce){.sign h1{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Unofficial concept design, not affiliated with Wasaga Barber Shop · prices shown are samples</div>
+
+<header class="top"><div class="wrap">
+<a class="brand" href="#">Wasaga Barber</a>
+<nav class="links"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#visit">Hours &amp; Location</a></nav>
+<a class="btn pink" href="tel:+17054291330">Book Now</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div class="sign"><div class="open">Open</div><h1>Wasaga Barber</h1><div class="sub">Shop</div></div>
+<p>Clean fades, sharp beard trims and classic hot towel shaves, right on Mosley Street in Wasaga Beach.</p>
+<div class="ctas"><a class="btn pink" href="tel:+17054291330">Book Now · 705-429-1330</a><a class="btn" href="#services">See Services</a></div>
+<div class="status" id="status"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Services &amp; <span>Prices</span></h2>
+<p class="lead">Walk in or call ahead to save your spot.</p>
+<div class="menu" id="menu"></div>
+<p class="note">Sample prices for this concept. Final prices to be confirmed by Wasaga Barber Shop.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<h2>The <span>Shop</span></h2>
+<p class="lead">Tap a picture to see it bigger.</p>
+<div class="gallery" id="gal"></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<h2>Hours &amp; <span>Location</span></h2>
+<p class="lead">Easy parking right on Mosley Street.</p>
+<div class="visit">
+<div class="card"><h3>Hours</h3><table><tbody id="hours"></tbody></table><p class="note">Holiday hours may vary. Call to confirm.</p></div>
+<div class="card"><h3>Find us</h3>
+<p>1295 Mosley St, Unit 4<br>Wasaga Beach, ON</p>
+<p><a class="big" href="tel:+17054291330">705-429-1330</a></p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=1295+Mosley+St+Unit+4+Wasaga+Beach+ON">Get Directions</a></p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="brand">Wasaga Barber</div>
+<p>1295 Mosley St, Unit 4, Wasaga Beach, ON · <a href="tel:+17054291330">705-429-1330</a></p>
+<p>© <span id="yr"></span> Wasaga Barber Shop</p>
+</div></footer>
+
+<div class="mcall"><a class="btn" href="tel:+17054291330">Book Now · Call 705-429-1330</a></div>
+
+<dialog id="dlg"><div id="dlgart"></div><div class="bar"><span id="dlgcap"></span><button id="dlgx" aria-label="Close">×</button></div></dialog>
+
+<script>
+{
+const services=[
+["Men's Haircut","$30","Classic cuts, fades and tapers, finished with a hot lather neck shave."],
+["Beard Trim","$18","Shape-up and line-up to keep your beard sharp."],
+["Haircut + Beard","$42","The full refresh: cut, beard trim and line-up."],
+["Head Shave","$28","Smooth straight-razor head shave with hot lather."],
+["Hot Towel Shave","$35","Old-school straight-razor shave with hot towels and aftershave."],
+["Kids' Cut (12 & under)","$22","Patient, friendly cuts for the little ones."]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('menu').innerHTML=services.map(s=>`<div class="svc"><div class="row"><h3>${esc(s[0])}</h3><span class="price">${esc(s[1])}</span></div><p>${esc(s[2])}</p></div>`).join('');
+
+const hours=[["Sunday",null],["Monday",[9,18]],["Tuesday",[9,18]],["Wednesday",[9,18]],["Thursday",[9,18]],["Friday",[9,18]],["Saturday",[9,16]]];
+const fmt=h=>(h>12?h-12:h)+':00 '+(h>=12?'PM':'AM');
+const now=new Date(),d=now.getDay(),hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'today':''}"><td>${hours[i][0]}</td><td>${hours[i][1]?fmt(hours[i][1][0])+' – '+fmt(hours[i][1][1]):'Closed'}</td></tr>`).join('');
+const t=hours[d][1],open=t&&hr>=t[0]&&hr<t[1];
+document.getElementById('status').innerHTML=open?`<b>● Open now</b> · until ${fmt(t[1])}`:`<b class="closed">● Closed now</b> · see hours below`;
+document.getElementById('yr').textContent=now.getFullYear();
+
+/* neon illustrations: drawn, not photos */
+const g=(c,w=3)=>`fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"`;
+const P='#ff2e88',B='#21e6ff',W='#ffe9f4',Y='#ffd84d';
+const wall=`<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="rg" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#1d1530"/><stop offset="1" stop-color="#07070d"/></radialGradient></defs><rect width="200" height="200" fill="url(#rg)"/><g stroke="#ffffff" stroke-opacity=".04">${Array.from({length:10},(_,i)=>`<line x1="0" y1="${i*20+10}" x2="200" y2="${i*20+10}"/>`).join('')}</g>`;
+const art=[
+["Barber pole",`<rect x="80" y="34" width="40" height="132" rx="20" ${g(B)}/><g ${g(P,4)}><path d="M82 64 L118 44"/><path d="M82 92 L118 72"/><path d="M82 120 L118 100"/><path d="M82 148 L118 128"/></g><line x1="70" y1="30" x2="130" y2="30" ${g(W,4)}/><line x1="70" y1="170" x2="130" y2="170" ${g(W,4)}/><circle cx="100" cy="22" r="6" ${g(W)}/>`],
+["Shears",`<g ${g(B,4)}><circle cx="70" cy="140" r="18"/><circle cx="130" cy="140" r="18"/><path d="M82 126 L128 40"/><path d="M118 126 L72 40"/></g><circle cx="100" cy="94" r="4" fill="${W}" filter="url(#glow)"/><path d="M30 50 q10 -16 20 0 q10 16 20 0" ${g(P,2.5)}/>`],
+["Clippers",`<rect x="74" y="56" width="52" height="112" rx="22" ${g(P)}/><rect x="68" y="36" width="64" height="20" rx="3" ${g(B)}/><g ${g(B,2)}>${[76,84,92,100,108,116,124].map(x=>`<line x1="${x}" y1="28" x2="${x}" y2="36"/>`).join('')}</g><line x1="100" y1="80" x2="100" y2="104" ${g(W,5)}/><path d="M100 168 q0 18 -24 22" ${g(P,2)}/>`],
+["Straight razor",`<path d="M40 120 L140 70 q18 -6 20 10 L66 132 Z" ${g(W)}/><path d="M66 132 L40 150 q-12 6 -14 -6 L40 120" ${g(P)}/><circle cx="46" cy="130" r="3" fill="${P}" filter="url(#glow)"/><path d="M120 120 q20 10 40 0" ${g(B,2)}/><path d="M125 135 q15 8 30 0" ${g(B,2)}/>`],
+["The chair",`<g ${g(B)}><path d="M70 40 h60 v56 h-60 z"/><path d="M60 100 h80 v20 h-80 z"/><path d="M60 100 v-16 M140 100 v-16"/><path d="M100 120 v36"/><path d="M70 166 h60"/><path d="M90 120 l-18 26 h56 l-18 -26"/></g><path d="M100 156 v10" ${g(P,4)}/><circle cx="100" cy="30" r="6" ${g(P)}/>`],
+["Comb & brush",`<rect x="34" y="60" width="132" height="22" rx="4" ${g(B)}/><g ${g(B,2)}>${Array.from({length:14},(_,i)=>`<line x1="${42+i*9}" y1="82" x2="${42+i*9}" y2="${i<7?104:96}"/>`).join('')}</g><rect x="56" y="124" width="70" height="30" rx="14" ${g(P)}/><path d="M126 139 h44" ${g(P,6)}/><g ${g(W,2)}>${[64,74,84,94,104,114].map(x=>`<line x1="${x}" y1="124" x2="${x}" y2="112"/>`).join('')}</g>`],
+["Fresh fade",`<path d="M70 150 q-12 -70 30 -90 q42 20 30 90" ${g(W)}/><path d="M74 104 q26 -36 52 0" ${g(P)}/><g stroke="${B}" stroke-width="2" filter="url(#glow)" opacity=".9">${[112,120,128,136].map((y,i)=>`<line x1="${72+i}" y1="${y}" x2="${78+i}" y2="${y}" stroke-opacity="${1-i*.2}"/><line x1="${122-i}" y1="${y}" x2="${128-i}" y2="${y}" stroke-opacity="${1-i*.2}"/>`).join('')}</g><path d="M84 162 q16 10 32 0" ${g(P,2.5)}/>`],
+["Hot towel shave",`<path d="M50 120 q50 -40 100 0 q-50 30 -100 0z" ${g(W)}/><g ${g(P,2.5)}><path d="M70 92 q-8 -14 0 -26 q8 -12 0 -24"/><path d="M100 86 q-8 -14 0 -26 q8 -12 0 -24"/><path d="M130 92 q-8 -14 0 -26 q8 -12 0 -24"/></g><path d="M60 150 h80" ${g(B,4)}/><path d="M70 162 h60" ${g(B,2)}/>`]
+];
+const svg=a=>`<svg viewBox="0 0 200 200" role="img" aria-label="${esc(a[0])} neon illustration">${wall}${a[1]}</svg>`;
+document.getElementById('gal').innerHTML=art.map((a,i)=>`<figure tabindex="0" data-i="${i}">${svg(a)}<figcaption>${esc(a[0])}</figcaption></figure>`).join('');
+const dlg=document.getElementById('dlg');
+const show=i=>{document.getElementById('dlgart').innerHTML=svg(art[i]);document.getElementById('dlgcap').textContent=art[i][0];dlg.showModal()};
+document.getElementById('gal').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i)});
+document.getElementById('gal').addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i)}});
+document.getElementById('dlgx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+}
+</script>
+</body>
+</html>
